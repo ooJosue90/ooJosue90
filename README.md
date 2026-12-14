@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/ooJosue90/ooJosue90/main/assets/banner.svg" alt="Paul Joshue Farias, Software Engineer, Full-Stack and Android">
+<img width="100%" src="https://raw.githubusercontent.com/ooJosue90/ooJosue90/main/assets/banner.svg" alt="Josue Farias, Software Engineer, Full-Stack and Android">
 
 <a href="https://github.com/ooJosue90">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Full-stack+with+TypeScript+%26+Python;Native+Android+apps+in+Kotlin;AI+agents+with+LangGraph+%26+Claude;1%2C077+unit+tests+and+counting" alt="Full-stack with TypeScript and Python. Native Android in Kotlin. AI agents with LangGraph and Claude.">
@@ -54,8 +54,8 @@ Open to work: available immediately, on-site, hybrid or remote.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ooJosue90&show_icons=true&hide_border=true&theme=transparent&title_color=58a6ff&icon_color=58a6ff" alt="Paul's GitHub stats">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ooJosue90&layout=compact&hide_border=true&theme=transparent&title_color=58a6ff" alt="Paul's most used languages">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ooJosue90&show_icons=true&hide_border=true&theme=transparent&title_color=58a6ff&icon_color=58a6ff" alt="Josue's GitHub stats">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ooJosue90&layout=compact&hide_border=true&theme=transparent&title_color=58a6ff" alt="Josue's most used languages">
 
 
 </div>
