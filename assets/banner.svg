@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="t">
+  <title id="t">Paul Joshue Farias, Software Engineer, Full-Stack and Android</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#064e3b"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="1000" height="220" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1000" height="220" fill="url(#bg)"/>
+    <path fill="#ffffff" fill-opacity="0.10" d="M0 150 C 150 110 300 190 500 150 S 850 110 1000 150 V220 H0Z">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -60 6; 0 0" dur="7s" repeatCount="indefinite"/>
+    </path>
+    <path fill="#ffffff" fill-opacity="0.14" d="M0 175 C 200 140 350 210 550 175 S 880 145 1000 175 V220 H0Z">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 70 -5; 0 0" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <text x="500" y="102" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Paul Joshue Farias
+      <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/>
+    </text>
+    <text x="500" y="142" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="22" fill="#d1fae5">Software Engineer · Full-Stack &amp; Android
+      <animate attributeName="opacity" values="0;1" begin="0.6s" dur="1.2s" fill="freeze"/>
+    </text>
+  </g>
+</svg>
